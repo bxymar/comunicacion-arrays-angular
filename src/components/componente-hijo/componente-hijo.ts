@@ -9,4 +9,6 @@ import { Component, input } from '@angular/core';
 export class ComponenteHijo {
 
   arraysNumerosRecibido = input<number[]>();
+  // Recibir el array de tareas
+  
 }
